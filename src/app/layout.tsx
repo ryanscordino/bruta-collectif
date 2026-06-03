@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "BRUTA COLLECTIF",
     description: "collectif culinaire // private events",
-    // url: "https://bruta-collectif.com",
+    url: "https://bruta-collectif.com",
     siteName: "BRUTA COLLECTIF",
     images: [
       {
