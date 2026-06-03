@@ -3,14 +3,15 @@
 import Image from "next/image";
 import { useState, useEffect } from "react";
 
+const images = [
+  "/logo-1.jpeg",
+  "/logo-2.jpeg",
+  "/logo-3.jpeg",
+  "/logo-4.jpeg",
+];
+
 export default function Home() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
-  const images = [
-    "/logo-1.jpeg",
-    "/logo-2.jpeg",
-    "/logo-3.jpeg",
-    "/logo-4.jpeg",
-  ];
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -18,7 +19,7 @@ export default function Home() {
     }, 500);
 
     return () => clearInterval(interval);
-  }, [images.length]);
+  }, []);
 
   return (
     <div className="flex flex-col justify-center items-center font-mono h-screen">
